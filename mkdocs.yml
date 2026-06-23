@@ -105,6 +105,7 @@ nav:
     - MCP server: guides/mcp.md
     - Async: guides/async.md
     - Batch helpers: guides/batch.md
+    - Spotify playlist → CSV: guides/spotify-playlist-to-csv.md
     - Media downloads: guides/media-downloads.md
     - Response caching: guides/caching.md
     - Anti-ban & resilience: guides/anti-ban.md
