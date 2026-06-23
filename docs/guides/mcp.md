@@ -74,6 +74,42 @@ Add to `claude_desktop_config.json`:
 Then ask Claude things like *"summarize this Spotify episode from its
 transcript"* or *"what colors should I theme this album page with?"*.
 
+## Use it from Cursor
+
+Add to `.cursor/cursor.json`:
+
+```json
+{
+  "mcpServers": {
+    "spotifyscraper": {
+      "command": "spotifyscraper-mcp",
+      "env": { "SPOTIFY_SP_DC": "<your sp_dc cookie>" }
+    }
+  }
+}
+```
+
+Cursor can then use the `spotifyscraper` tools. Remember to restart Cursor after changing the config.
+
+## Use it from Cline
+
+Add to `~/.cline/config.yaml`:
+
+```yaml
+mcp_servers:
+  spotifyscraper:
+    command: spotifyscraper-mcp
+    env:
+      SPOTIFY_SP_DC: "<your sp_dc cookie>"
+```
+
+Cline can then use the `spotifyscraper` tools. Remember to restart Cline after changing the config.
+
+
+
+
+
+
 ## What the server exposes
 
 - **Tools** — every getter: `get_track` / `get_album` / `get_artist` /

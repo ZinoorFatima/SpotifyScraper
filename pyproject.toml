@@ -71,6 +71,7 @@ Author = "https://aliakhtari.com"
 
 [dependency-groups]
 dev = [
+  "spotifyscraper[cli]",
   "mcp>=1.2",
   "mutagen>=1.47",
   "mypy>=1.14",
