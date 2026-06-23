@@ -5,7 +5,7 @@
 # skips hidden .pth files, which breaks `uv run python -c "import ..."`.
 # Clearing the flag restores ad-hoc imports. Harmless no-op on Linux.
 dev:
-	uv sync
+	uv sync --dev
 	-command -v chflags >/dev/null 2>&1 && chflags nohidden .venv/lib/python*/site-packages/*.pth 2>/dev/null || true
 
 lint:
