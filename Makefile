@@ -19,7 +19,7 @@ format:
 type:
 	uv run mypy src
 
-test:
+test: dev
 	uv run pytest
 
 cov:
